@@ -4,9 +4,11 @@
 
 **[تحميل شراع التقوى من Google Play](https://play.google.com/store/apps/details?id=com.adnan.shiraa_taqwa)**
 
-## أداة مجانية: جدول حفظ القرآن بالأثمان والأحزاب
+## أداة مجانية عالمية: جدول حفظ القرآن ومراجعته
 
-[احسب خطتك الشخصية لحفظ ومراجعة القرآن](https://tawhidlah11-stack.github.io/Shiraa-Al-Taqwa-STANDAR-Apps/hifz-planner.html): اختر مقدار الحفظ، أيام المراجعة والتاريخ لتحصل على جدول قابل للطباعة والمشاركة، دون تسجيل حساب.
+[احسب خطتك الشخصية لحفظ ومراجعة القرآن](https://tawhidlah11-stack.github.io/Shiraa-Al-Taqwa-STANDAR-Apps/hifz-planner.html): اختر مقدار الحفظ، أيام المراجعة والتاريخ لتحصل على جدول قابل للطباعة والمشاركة، دون تسجيل حساب. يمكن التبديل بين الأثمان والصفحات، واختيار إحدى 13 لغة مترجمة.
+
+[English Quran Memorization & Revision Planner](https://tawhidlah11-stack.github.io/Shiraa-Al-Taqwa-STANDAR-Apps/hifz-planner-en.html) · [Planificateur en français](https://tawhidlah11-stack.github.io/Shiraa-Al-Taqwa-STANDAR-Apps/hifz-planner-fr.html)
 
 ## المصحف الإلكتروني: ورش وحفص دون إنترنت
 
