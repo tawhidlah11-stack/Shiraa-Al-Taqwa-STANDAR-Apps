@@ -1,27 +1,46 @@
-# تطبيق شراع التقوى - Shiraa Al-Taqwa (STANDAR Apps)
+# شراع التقوى | القرآن الكريم بروايتي ورش وحفص
 
-**شراع التقوى** هو تطبيق إسلامي مجاني بالكامل وخالٍ تماماً من الإعلانات المزعجة، يرافقك في يومك لقراءة القرآن الكريم، والأذكار اليومية، ومواقيت الصلاة، والتسبيح الإلكتروني، وختم القرآن.
+**شراع التقوى (Shiraa Al-Taqwa)** تطبيق إسلامي للأندرويد من تطوير STANDAR Apps في المغرب. اقرأ القرآن الكريم برواية ورش عن نافع أو حفص عن عاصم دون إنترنت، واستمع إلى التلاوات، وتابع مواقيت الصلاة والأذكار في مكان واحد.
 
-## مميزات تطبيق شراع التقوى (الإصدار 3.4)
-* **القرآن الكريم كاملاً:** تصفح وقراءة السور والآيات بخط واضح ومريح للعين.
-* **الاستماع للقرآن الكريم:** تلاوات خاشعة بصوت نخبة من القراء.
-* **الأذكار اليومية والتسبيح:** أذكار الصباح والمساء وسبحة إلكترونية تفاعلية.
-* **مواقيت الصلاة والتنبيهات:** تنبيهات صوتية مخصصة للأذان والتكبير تعمل بدون إنترنت.
-* **بدون إعلانات (Ad-Free):** تجربة استخدام نقية وهادئة مئة بالمئة.
+**[تحميل شراع التقوى من Google Play](https://play.google.com/store/apps/details?id=com.adnan.shiraa_taqwa)**
 
----
+## المصحف الإلكتروني: ورش وحفص دون إنترنت
 
-## روابط التحميل الرسمية (Download Links)
+اختر رواية ورش عن نافع، المنتشرة في المغرب، أو حفص عن عاصم. يمكنك تقليب صفحات المصحف باللمس، والبحث عن السور والآيات، ومتابعة تقدمك في القراءة والختمة. يدعم التطبيق قراءة القرآن والأذكار دون اتصال بالإنترنت، وتوفر واجهته خيارات لتجربة القراءة، منها صوت اختياري لتقليب الصفحات.
 
-يمكنك تحميل أحدث إصدار (`3.4`) من تطبيق **شراع التقوى** (`com.adnan.shiraa_taqwa`) عبر المتجر المناسب لهاتفك:
+## الاستماع إلى القرآن الكريم
 
-* **Google Play (متجر جوجل بلاي):** [تحميل مباشر من Google Play](https://play.google.com/store/apps/details?id=com.adnan.shiraa_taqwa)
-* **APKPure:** [تحميل ملف APK من APKPure](https://apkpure.com/p/com.adnan.shiraa_taqwa)
-* **Uptodown:** [تحميل من متجر Uptodown](https://shiraa-al-taqwa.ar.uptodown.com/android)
-* **Aptoide:** [تحميل من متجر Aptoide](https://ar.aptoide.com/)
+اختر من بين 244 قارئاً بحسب قائمة التطبيق على Google Play، من بينهم عمر القزابري والعيون الكوشي ومشاري العفاسي وعبد الباسط عبد الصمد. تحتاج التلاوات المسموعة عبر الإنترنت إلى اتصال بالشبكة.
 
----
+## مواقيت الصلاة والأذكار
 
-## روابط المطور والخصوصية
-* **الموقع الرسمي والمدونة:** [STANDAR Apps Blog](https://digital-standar.blogspot.com)
-* **سياسة الخصوصية وشروط الاستخدام:** [الاطلاع على سياسة الخصوصية](https://papaya-shortbread-40b84d.netlify.app/)
+- مواقيت الصلوات بحسب الموقع أو المدينة التي تختارها يدوياً.
+- تنبيهات الأذان مع إمكان تحديد نوع التنبيه، واتجاه القبلة.
+- أذكار الصباح والمساء والأدعية اليومية والتسبيح الإلكتروني.
+- عرض التاريخ الهجري في بطاقة الصلاة.
+
+## أسئلة شائعة
+
+### هل يدعم شراع التقوى رواية ورش عن نافع؟
+نعم، يوفر التطبيق قراءة المصحف بروايتي ورش وحفص.
+
+### هل يمكن قراءة القرآن دون إنترنت؟
+نعم، قراءة القرآن والأذكار تعمل دون اتصال. أما التلاوات المباشرة عبر الإنترنت فتحتاج إلى اتصال.
+
+### أين أجد أحدث إصدار؟
+من [صفحة شراع التقوى الرسمية على Google Play](https://play.google.com/store/apps/details?id=com.adnan.shiraa_taqwa)، حيث تظهر النسخة المتاحة لجهازك.
+
+## English — Shiraa Al-Taqwa
+
+A Quran and daily worship app developed in Morocco for Muslims worldwide. Read the Quran offline in Warsh or Hafs, listen to online recitations, follow prayer times and Qibla direction, and read daily adhkar.
+
+[Download on Google Play](https://play.google.com/store/apps/details?id=com.adnan.shiraa_taqwa)
+
+## روابط مفيدة
+
+- [Google Play — التحميل الرسمي للأندرويد](https://play.google.com/store/apps/details?id=com.adnan.shiraa_taqwa)
+- [APKPure — متجر بديل](https://apkpure.net/ar/شراع-التقوى/com.adnan.shiraa_taqwa) — قد تختلف النسخة عن Google Play.
+- [مدونة STANDAR Apps: شروحات التطبيق والمحتوى](https://digital-standar.blogspot.com/)
+- [سياسة الخصوصية المنشورة في Google Play](https://shiraa-at-taqwa-privacy.elchoutiadnan.chatgpt.site/)
+
+معرّف التطبيق: `com.adnan.shiraa_taqwa` — STANDAR Apps
