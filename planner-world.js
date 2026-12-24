@@ -43,7 +43,23 @@ $("start").value=today();try{const p=new URLSearchParams(location.hash.slice(1))
 $("planner").addEventListener("submit",e=>{e.preventDefault();render(true)});
 $("unit").addEventListener("change",()=>{const max=maxFor($("unit").value),other=max===480?604:480;if(Number($("target").value)===other)$("target").value=String(max);if(Number($("target").value)>max)$("target").value=String(max);updateMax()});
 $("reset").addEventListener("click",()=>{$("planner").reset();$("start").value=today();updateMax();render(true)});
-$("expand").addEventListener("click",()=>{full=!full;renderRows()});$("print").addEventListener("click",()=>window.print());
+$("expand").addEventListener("click",()=>{full=!full;renderRows()});
+// Print every planned day, even when the screen shows only the first 30.
+let printExpanded=false;
+function preparePrint(){
+  if(!plan||$("results").classList.contains("hidden")||full||plan.rows.length<=30)return;
+  printExpanded=true;full=true;renderRows();
+}
+function restoreAfterPrint(){
+  if(!printExpanded)return;
+  printExpanded=false;full=false;renderRows();
+}
+window.addEventListener("beforeprint",preparePrint);
+window.addEventListener("afterprint",restoreAfterPrint);
+$("print").addEventListener("click",()=>{
+  preparePrint();
+  try{window.print()}catch(e){restoreAfterPrint();throw e}
+});
 $("share").addEventListener("click",async()=>{const link=makeLink(current);try{await navigator.clipboard.writeText(link);$("shareStatus").textContent=L[40];$("shareStatus").classList.add("ok")}catch(e){$("shareLink").classList.add("show");$("shareLink").focus();$("shareLink").select();$("shareStatus").textContent=L[41]}});
 const go=v=>{if(!v)return;const u=new URL(v,location.href);if(location.hash)u.hash=location.hash;location.href=u.href;};
 $("language").addEventListener("change",e=>go(e.target.value));
